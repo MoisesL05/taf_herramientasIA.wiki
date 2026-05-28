@@ -1,5 +1,5 @@
 - [Inicio](Home)
-- [Introduccción](Introducción)
+- [Introducción](Introducción)
 - [Marco Teórico](Marco-Teórico)
 - [Descripción del dataset](Descripción-del-dataset)
 - [Pasos del proyecto](Pasos-del-proyecto)
