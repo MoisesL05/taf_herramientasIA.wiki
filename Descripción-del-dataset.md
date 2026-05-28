@@ -12,4 +12,4 @@ Por otro lado se utilizan 2 archivos CSV, los cuales son generados dinámicament
 
 El archivo _productos.py_, permite crear dentro de la carpeta data el archivo _productos.csv_, que contiene 75.000 registros de nombres de productos con su respectiva categoría. Se consideró también que no se repitan nombres dentro de este archivo.
 
-De la misma manera el archivo _usuarios.py_, permite crear el archivo _usuarios.csv_ dentro de la carpeta data. Contiene 260.000 registro de nombres de usuario con país de origen, los nombres no se repiten pero los países si.
+De la misma manera el archivo _usuarios.py_, permite crear el archivo _usuarios.csv_ dentro de la carpeta data. Contiene 260.000 registro de nombres de usuario con país de origen y edad, los nombres no se repiten pero los países si, la edad fue tomada aleatoriamente.
