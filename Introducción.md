@@ -6,11 +6,11 @@ Para cumplir con estos requerimientos, se escogió una base de datos de revision
 
 Las herramientas utilizadas son:
 
-_- Python._
-_- Google Colab._
-_- Pandas._
-_- Matplotlib._
-_- Bokeh._
-_- Pygwalker._
+* _Python._
+* _Google Colab._
+* _Pandas._
+* _Matplotlib._
+* _Bokeh._
+* _Pygwalker._
 
 En el archivo README.md constan los enlaces necesarios para descargar archivos que no se pudieron subir dentro del repositorio por motivo de exceder el tamaño permitido.
