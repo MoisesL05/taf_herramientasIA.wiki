@@ -21,6 +21,4 @@ Similas que con los productos se seleccionan los id unicos de usuarios que estan
 Con los 3 datasets listos se los mezcla en uno solo (df_final), para esto primero se mezclan df_base con df_productos en df_final, con ProductId como campo de unión. Luego se mezcla df_final con df_usuarios con UserId como campo de unión. Como último paso de esta sección se convierte el dataset df_vinal a CSV y se lo deja almacenado en el drive.
 
 # Gráfico 1. Distribución general de puntuación otorgada.
-![Gráfico 1](
-<img width="670" height="658" alt="image" src="https://github.com/user-attachments/assets/f3ad0ad8-d956-4f77-96fb-1db024533db0" />
-)
+![Gráfico 1](images/grafico1.png)
