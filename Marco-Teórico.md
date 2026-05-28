@@ -1,17 +1,17 @@
-****## ## Python****
+**## Python**
 Python es un lenguaje de programación de alto nivel ampliamente utilizado en proyectos de ciencia de datos, inteligencia artificial, automatización y desarrollo web debido a su sintaxis clara y su amplia disponibilidad de bibliotecas especializadas. Su diseño orientado a la legibilidad facilita el aprendizaje y acelera el desarrollo de aplicaciones analíticas y científicas. Además, Python posee una gran comunidad de desarrolladores que contribuye constantemente con herramientas para procesamiento de datos, visualización y aprendizaje automático, convirtiéndolo en uno de los lenguajes predominantes en entornos académicos y empresariales (Van Rossum & Drake, 2009).
 
-****## ## Google Colab****
+**## Google Colab**
 Google Colaboratory es una plataforma basada en la nube que permite ejecutar cuadernos Jupyter directamente desde el navegador sin necesidad de instalar software local. Esta herramienta facilita el desarrollo colaborativo de proyectos de análisis de datos e inteligencia artificial, ya que integra soporte para Python, acceso a GPU y almacenamiento en Google Drive. Su utilización se ha popularizado en entornos educativos y de investigación por simplificar la experimentación y el entrenamiento de modelos de aprendizaje automático (Bisong, 2019).
 
-****## ## Pandas****
+**## Pandas**
 Pandas es una biblioteca de Python especializada en manipulación y análisis de datos estructurados. Proporciona estructuras de datos eficientes, como DataFrame y Series, que permiten realizar procesos de limpieza, transformación, filtrado y agregación de información de manera eficiente. Gracias a su integración con otras bibliotecas del ecosistema científico de Python, Pandas se ha convertido en una herramienta esencial para proyectos de análisis estadístico, minería de datos y aprendizaje automático (McKinney, 2010).
 
-****## ## Matplotlib****
+**## Matplotlib**
 Matplotlib es una biblioteca de visualización gráfica para Python orientada a la creación de gráficos estáticos, animados e interactivos. Su flexibilidad permite generar diagramas de barras, gráficos de líneas, histogramas, gráficos circulares y representaciones estadísticas complejas, facilitando la interpretación visual de los datos. Matplotlib es ampliamente utilizada en investigaciones científicas y proyectos analíticos debido a su compatibilidad con bibliotecas como NumPy y Pandas, además de su capacidad para personalizar visualizaciones de alta calidad (Hunter, 2007).
 
-****## ## Bokeh****
+**## Bokeh**
 Bokeh es una biblioteca de visualización interactiva desarrollada para crear gráficos dinámicos y aplicaciones analíticas orientadas a la web. A diferencia de otras herramientas centradas en gráficos estáticos, Bokeh permite integrar funcionalidades de interacción como zoom, filtros y selección de datos en tiempo real. Su arquitectura basada en tecnologías web facilita la construcción de dashboards y visualizaciones avanzadas para análisis exploratorio de datos y aplicaciones de inteligencia empresarial (Bokeh Development Team, 2024).
 
-****## ## PyGWalker****
+**## PyGWalker**
 PyGWalker es una herramienta de exploración visual de datos que combina capacidades analíticas de Python con interfaces gráficas similares a plataformas de inteligencia de negocios. Permite transformar conjuntos de datos de Pandas en visualizaciones interactivas mediante operaciones de arrastrar y soltar, facilitando el análisis exploratorio sin necesidad de escribir grandes cantidades de código. PyGWalker se utiliza principalmente en entornos de ciencia de datos para acelerar la comprensión y representación visual de información compleja (Kanaries, 2024).
