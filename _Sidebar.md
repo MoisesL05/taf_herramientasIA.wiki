@@ -4,4 +4,4 @@
 - [Descripción del dataset](Descripción-del-dataset)
 - [Pasos del proyecto](Pasos-del-proyecto)
 - [Conclusiones](Conclusiones)
-- [Referncias](Referencias)
+- [Referencias](Referencias)
