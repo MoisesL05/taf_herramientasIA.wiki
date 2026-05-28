@@ -1,5 +1,3 @@
-# **Introducción**
-
 El presente repositorio sirve como almacenamiento de los principales archivos y enlaces necesarios para dar solución al trabajo final del módulo Herramientas para Inteligencia Artificial, de la maestría Inteligencia Artifical Aplicada.
 
 El trabajo consiste en obtener dos datasets, una base de datos y un CSV para, que luego se juntarán en un solo dataset y se consumirán a través de una librería como Pandas o similar, para finalmente mostrar visualizaciones de la información contenida en el dataset del resultado.
