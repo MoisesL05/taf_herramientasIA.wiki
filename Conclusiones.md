@@ -1,1 +1,4 @@
-Aqui las conclusiones
+* Con la integración de múltiples fuentes de datos fue posible construir un dataset único, para posterior generación de visualizaciones de manera sencilla y práctica.
+* Utilizar Python y herramientas basadas en IA, facilita el tratamiento que se puede realizar sobre información, además de que genera visualizaciones rápidas que permiten entender de mejor manera el contenido, agregando valor para la toma de decisiones empresariales.
+* Google Colab como entorno de trabajo permite un mejor ambiente de control para el código a través de los datasets, sin instalaciones complicadas y todo en ambiente de nube. Aunque no fue el motivo de este trabajo, con esta herramienta es posible el trabajo colaborativo entre mútiples usuarios.
+* La preparación y limpieza de los datos es clave para generar análisis de información correctamente. Esto garantiza la consistencia y validez de los resultados generados.
