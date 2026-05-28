@@ -1,1 +1,0 @@
-Bienvenido a la wiki del Trabajo Académico Final de Herramientas para Inteligencia Artificial
