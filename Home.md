@@ -6,4 +6,4 @@ Bienvenido a la wiki del Trabajo Académico Final de Herramientas para Inteligen
 - [Descripción del dataset](Descripción-del-dataset)
 - [Pasos del proyecto](Pasos-del-proyecto)
 - [Conclusiones](Conclusiones)
-- [Referncias](Referencias)
+- [Referencias](Referencias)
