@@ -21,11 +21,15 @@ Similas que con los productos se seleccionan los id unicos de usuarios que estan
 Con los 3 datasets listos se los mezcla en uno solo (df_final), para esto primero se mezclan df_base con df_productos en df_final, con ProductId como campo de unión. Luego se mezcla df_final con df_usuarios con UserId como campo de unión. Como último paso de esta sección se convierte el dataset df_vinal a CSV y se lo deja almacenado en el drive.
 
 # Gráfico 1. Distribución general de puntuación otorgada.
-<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico1.png" width="450">
+<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico1.png" width="450"><br>
+Utilizando las puntuaciones otorgadas se establecen los rangos entre 0 a 5 estrellas. Luego se cuentan para cada rango las puntuaciones otorgadas. Utilizando matplotlib se genera un gráfico tipo pastel.
 
 # Gráfico 2. Compras realizadas por mes.
-<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico2.png" width="450">
+<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico2.png" width="450"><br>
+Para este gráfico se utilizó bokeh, primero se realizó la conversión del campo time a fecha para poder extraer correctamente el mes de cada comentario. Luego se cuentan las compras realizadas dentro de cada mes. Finalmente se arma el grafico tipo barras.
 
 # Gráfico 3. Compras por país.
-<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico3.png" width="450">
-<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico3completo.png" width="450">
+<img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico3.png" width="450"><br>
+Para el tercer gráfico se utilizó pygwalker, como en esta herramienta el gráfico puede ser generado a partir de los campos, envié solamente una parte filtrada que sirva de muestra, en este caso relacionada al resumen de compras por país.
+<br><img src="https://raw.githubusercontent.com/MoisesL05/taf_herramientasIA/main/images/grafico3completo.png" width="450"><br>
+En esta última imágen se evidencia todo el ambiente de pygwalker donde se pueden ir intecambiando los campos para genererar gráficos personalizados.
