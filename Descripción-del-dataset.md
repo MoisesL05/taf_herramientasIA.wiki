@@ -6,7 +6,7 @@ Para formar el dataset final que se utilizará en la solución de este trabajo s
 
 La base de datos se obtuvo de Kaggle en el siguiente link: [Base de datos de revisiones en Amazon](https://www.kaggle.com/datasets/joychakraborty2000/amazon-customers-data), fue también subida a Google Drive por las limitaciones de tamaño que el repositorio permite subir directamente, el link de descarga esta en README.md.
 
-Se trata de una tabla que contiene las revisiones en puntuación (Score) y en un comentario redactado por el usuario, acerca de la satisfacción de los clientes en su experiencia de compra utilizando el servicio de Amazon. Otros campos relevantes para este trabajo son: id de producto, id de usuario y la fecha, que esta almacenada en formato de tiempo UNIX. Existen otros campos como id de la revision o nombre de perfil, que no se utilizan dentro de la solución de este trabajo.
+Se trata de una tabla que contiene las revisiones en puntuación (Score) y un comentario redactado por el usuario, acerca de la satisfacción de los clientes en su experiencia de compra utilizando el servicio de Amazon. Otros campos relevantes para este trabajo son: el resumen del comentario, id de producto, id de usuario y la fecha, que esta almacenada en formato de tiempo UNIX. Existen otros campos como id de la revision o nombre de perfil, que no se utilizan dentro de la solución de este trabajo.
 
 Por otro lado se utilizan 2 archivos CSV, los cuales son generados dinámicamente utilizando Python y Faker, la idea es crear nombres de productos y nombres de usuario, ya que esto no existe en la base de datos.
 
