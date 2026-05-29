@@ -15,3 +15,6 @@ Bokeh es una biblioteca de visualización interactiva desarrollada para crear gr
 
 # PyGWalker
 PyGWalker es una herramienta de exploración visual de datos que combina capacidades analíticas de Python con interfaces gráficas similares a plataformas de inteligencia de negocios. Permite transformar conjuntos de datos de Pandas en visualizaciones interactivas mediante operaciones de arrastrar y soltar, facilitando el análisis exploratorio sin necesidad de escribir grandes cantidades de código. PyGWalker se utiliza principalmente en entornos de ciencia de datos para acelerar la comprensión y representación visual de información compleja (Kanaries, 2024).
+
+# Vader
+VADER (Valence Aware Dictionary and Sentiment Reasoner) es una herramienta de análisis de sentimientos basada en un diccionario léxico y un conjunto de reglas que permiten identificar la polaridad emocional de un texto como positiva, negativa o neutra. Su diseño está orientado al análisis de comentarios, reseñas y opiniones escritas, proporcionando resultados precisos sin requerir un proceso previo de entrenamiento. Debido a su eficiencia computacional y facilidad de implementación, VADER es ampliamente utilizado en estudios académicos y aplicaciones de minería de opiniones para evaluar la percepción y satisfacción de los usuarios (Hutto & Gilbert, 2014).
